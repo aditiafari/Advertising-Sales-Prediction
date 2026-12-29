@@ -7,6 +7,7 @@ Proyek ini bertujuan untuk memprediksi penjualan produk berdasarkan biaya iklan 
 Proyek ini menggunakan pendekatan Machine Learning dengan algoritma regresi untuk mempelajari hubungan antara biaya iklan dan penjualan produk, sehingga model dapat memperkirakan penjualan berdasarkan data iklan.
 
 Data yang dipakai didapat dari website open source kaggle dengan sumber : https://www.kaggle.com/datasets/bumba5341/advertisingcsv
+
 Kode yang dipakai didapat dari website yang sama dengan sumber : https://www.kaggle.com/code/virkhakumari/advertising-sales-prediction
 
 ## Dataset
